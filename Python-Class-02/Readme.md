@@ -29,6 +29,6 @@ Continued learning Python by exploring type conversion, string operations and so
 - [x] Type Conversion and Type Casting
 - [x] String Operations
 - [x] Bill and Average Price Calculation
-- [ ] Superhero Name Exercise
+- [x] Superhero Name Exercise
 
 Learning Python step by step through examples and practice.

@@ -34,6 +34,6 @@ Continued learning Python by understanding lists, tuples, sets and dictionaries 
 - [x] Loops and Loop Control Statements - Part 4
 - [x] Lists, Tuples, Sets and Dictionaries - Part 5
 - [x] Unique Roll Numbers Exercise
-- [ ] Employee Search Exercise
+- [x] Employee Search Exercise
 
 Learning Python step by step through examples and hands-on practice.
